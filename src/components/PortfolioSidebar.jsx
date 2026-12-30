@@ -39,7 +39,7 @@ function PortfolioSidebar() {
       {/* LEFT SIDEBAR */}
         <aside className="portfolio-sidebar">
             <div className="sidebar-profile">
-            <div className="sidebar-avatar">KB</div>
+            <div className="sidebar-avatar">GB</div>
 
             
             <p>E-LEARNING Developer & Graphics Designer </p>
