@@ -13,7 +13,7 @@ function App() {
     <>
         <Atmosphere />
         <Header className=""/>
-        <section className="hero container page-px relative flex flex-col justify-center section-pad-hero hero-fold max-md:pt-[80px]! max-md:pb-[72px]!" >
+        <section id="hero-badge" className="hero container page-px relative flex flex-col justify-center section-pad-hero hero-fold max-md:pt-[80px]! max-md:pb-[72px]!" >
           <p className="hero-badge">
             <span aria-hidden="true" className="hero-badge-dot"></span>
             Ready for New Challenges

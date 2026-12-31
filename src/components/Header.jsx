@@ -10,11 +10,11 @@ function Header() {
     <header className="site-header">
       <div className="container header-inner">
         <a href="/" className="brand" onClick={closeMenu}>
-          K<span>B</span>
+          G<span>B</span>
         </a>
 
         <nav className={`desktop-nav ${menuOpen ? "mobile-open" : ""}`}>
-          <a href="#services" onClick={closeMenu}>Home</a>
+          <a href="#hero-badge" onClick={closeMenu}>Home</a>
           <a href="#about-me" onClick={closeMenu}>About</a>
           <a href="#technical-skills" onClick={closeMenu}>Skills</a>
           <a href="#projects" onClick={closeMenu}>Projects</a>

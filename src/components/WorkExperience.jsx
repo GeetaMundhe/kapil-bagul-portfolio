@@ -69,7 +69,7 @@ function WorkExperience() {
       ],
     },
     {
-      role: "Enthral.ai Pune",
+      role: "Enthral.ai",
       company: "E-Learning Developer",
       duration: "23 Aug 2021 – 22 Sept 2023 ",
       responsibilities: [

@@ -15,7 +15,7 @@ import "./TechnicalSkills.css";
 
 function TechnicalSkills() {
   const skills = [
-    {
+     {
       icon: PenTool,
       title: "Articulate Storyline 360",
       description:
@@ -23,18 +23,32 @@ function TechnicalSkills() {
       tags: ["Storyline 360", "Rise 360", "Review 360", "Studio"],
     },
     {
-      icon: Code2,
-      title: "Frontend Development",
+      icon: Radio,
+      title: "Video Editing & Animation",
       description:
-        "Building custom LMS portals, dashboards and interactive apps with modern JS.",
-      tags: ["AI tools", "HTML5", "CSS3", "Tailwind", "JavaScript"],
+        "Editing and enhancing videos with professional transitions, motion graphics, animations, audio synchronization, and visual effects.",
+      tags: ["Adobe Premiere Pro", "After Effects", " Clipchamp", "Audacity", "Motion Graphics"],
     },
     {
-      icon: Radio,
-      title: "xAPI & SCORM",
+      icon: Code2,
+      title: "Graphic & Visual Design",
       description:
-        "Implementing learning data standards for tracking, reporting and LRS integration.",
-      tags: ["xAPI", "SCORM 1.2", "SCORM 2004", "LRS", "LRS"],
+        "Designing professional graphics, infographics, visual assets, and creative layouts for engaging digital learning experiences.",
+      tags: ["Adobe Photoshop", "Adobe Illustrator", "Infographics", "UI Design", "Visual Design"],
+    },
+    {
+      icon: PenTool,
+      title: "AI Video Creation",
+      description:
+        "Creating AI-powered videos using advanced prompting, cinematic scenes, character consistency, and AI video generation tools.",
+      tags: ["Google Flow", "AI Video", "Prompt Engineering", "Scene Generation", "Character Consistency"],
+    },
+    {
+      icon: Accessibility,
+      title: "Accessibility & UX",
+      description:
+        "WCAG 2.1 compliant, mobile-first, inclusive learning across all devices.",
+      tags: ["WCAG 2.1", "Section 508", "Responsive", "A11y"],
     },
     {
       icon: Monitor,
@@ -44,19 +58,22 @@ function TechnicalSkills() {
       tags: ["Moodle", "Cornerstone", "Docebo", "TalentLMS"],
     },
     {
+      icon: PenTool,
+      title: "xAPI & SCORM",
+      description:
+        "Implementing learning data standards for tracking, reporting and LRS integration.",
+      tags: ["xAPI", "SCORM 1.2", "SCORM 2004", "LRS"],
+    },
+  
+    
+    {
       icon: Bug,
       title: "Debugging",
       description:
         "Troubleshooting and resolving technical issues in eLearning applications.",
       tags: ["JavaScript", "CSS", "HTML", "LMS"],
     },
-    {
-      icon: Accessibility,
-      title: "Accessibility & UX",
-      description:
-        "WCAG 2.1 compliant, mobile-first, inclusive learning across all devices.",
-      tags: ["WCAG 2.1", "Section 508", "Responsive", "A11y"],
-    },
+    
   ];
 
   return (
